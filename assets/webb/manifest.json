@@ -1,0 +1,50 @@
+[
+  {
+    "id": "deep-field",
+    "title": "Webb's First Deep Field (NIRCam Image)",
+    "page": "https://science.nasa.gov/asset/webb/webbs-first-deep-field-nircam-image",
+    "image": "https://assets.science.nasa.gov/content/dam/science/missions/webb/science/2022/07/STScI-01G8H1K2BCNATEZSKVRN9Z69SR.png/jcr:content/renditions/cq5dam.web.1280.1280.png",
+    "file": "assets/webb/deep-field.png",
+    "bytes": 2105196
+  },
+  {
+    "id": "cosmic-cliffs",
+    "title": "“Cosmic Cliffs” in the Carina Nebula (NIRCam Image)",
+    "page": "https://science.nasa.gov/asset/webb/cosmic-cliffs-in-the-carina-nebula-nircam-image/",
+    "image": "https://assets.science.nasa.gov/content/dam/science/missions/webb/science/2022/07/STScI-01GA6KKWG229B16K4Q38CH3BXS.png/jcr:content/renditions/cq5dam.web.1280.1280.png",
+    "file": "assets/webb/cosmic-cliffs.png",
+    "bytes": 2360423
+  },
+  {
+    "id": "southern-ring",
+    "title": "Southern Ring Nebula (NIRCam Image)",
+    "page": "https://science.nasa.gov/asset/webb/southern-ring-nebula-nircam-image/",
+    "image": "https://assets.science.nasa.gov/content/dam/science/missions/webb/science/2022/07/STScI-01G8GZQ3ZFJRD8YF8YZWMAXCE3.png/jcr:content/renditions/cq5dam.web.1280.1280.png",
+    "file": "assets/webb/southern-ring.png",
+    "bytes": 2084148
+  },
+  {
+    "id": "stephans-quintet",
+    "title": "Stephan's Quintet (NIRCam and MIRI Composite Image)",
+    "page": "https://science.nasa.gov/asset/webb/stephans-quintet-nircam-and-miri-composite-image/",
+    "image": "https://assets.science.nasa.gov/content/dam/science/missions/webb/science/2022/07/STScI-01G8H49RQ0E48YDM8WKW9PP5XS.png/jcr:content/renditions/cq5dam.web.1280.1280.png",
+    "file": "assets/webb/stephans-quintet.png",
+    "bytes": 2167011
+  },
+  {
+    "id": "pillars",
+    "title": "Pillars of Creation (NIRCam Image)",
+    "page": "https://science.nasa.gov/asset/webb/pillars-of-creation-nircam-image/",
+    "image": "https://assets.science.nasa.gov/content/dam/science/missions/webb/science/2022/10/STScI-01GGF8H15VZ09MET9HFBRQX4S3.png/jcr:content/renditions/cq5dam.web.1280.1280.png",
+    "file": "assets/webb/pillars.png",
+    "bytes": 2549789
+  },
+  {
+    "id": "webb-telescope",
+    "title": "James Webb Space Telescope",
+    "page": "https://science.nasa.gov/mission/webb/",
+    "image": "https://science.nasa.gov/wp-content/uploads/2024/05/jwst_artist_concept_0.png",
+    "file": "assets/webb/webb-telescope.png",
+    "bytes": 1975060
+  }
+]

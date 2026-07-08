@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#08111f" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-orientation" content="landscape" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <title>元旦号探秘拉格朗日点</title>
+    <link rel="stylesheet" href="styles.css?v=20260623-touch-controls" />
+  </head>
+  <body>
+    <div class="game-shell" id="gameShell">
+      <canvas id="threeScene" class="three-scene" aria-hidden="true"></canvas>
+      <canvas id="scene" aria-label="元旦号探秘拉格朗日点游戏画面"></canvas>
+
+      <section class="home-intro-video-shell" id="homeIntroVideoShell" hidden aria-label="首页影片">
+        <div class="home-intro-video-frame">
+          <video id="homeIntroVideo" class="home-intro-video" playsinline preload="metadata"></video>
+          <div class="home-intro-video-scan" aria-hidden="true"></div>
+          <div class="home-intro-video-caption" id="homeIntroVideoCaption"></div>
+          <div class="home-intro-video-controls" aria-label="首页动画控制">
+            <button class="home-intro-video-play" id="homeIntroVideoPlay" type="button">点击播放动画</button>
+            <button class="home-intro-video-skip" id="homeIntroVideoSkip" type="button">跳过动画开启探秘</button>
+          </div>
+        </div>
+      </section>
+
+      <header class="hud" id="hud" aria-live="polite"></header>
+
+      <main class="ui-layer" id="uiLayer"></main>
+
+      <nav class="action-bar" id="actionBar" aria-label="快捷操作"></nav>
+
+      <section class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+          <button class="modal-close" data-modal-close aria-label="关闭">×</button>
+          <h2 id="modalTitle"></h2>
+          <div class="modal-body" id="modalBody"></div>
+          <div class="modal-actions" id="modalActions"></div>
+        </div>
+      </section>
+
+      <section class="orientation-overlay" id="orientationOverlay" aria-label="手机横屏提示">
+        <div class="orientation-card">
+          <div class="phone-rotate" aria-hidden="true">
+            <span></span>
+          </div>
+          <h2>请横屏游玩</h2>
+          <p>元旦号需要更宽的太空视野。请把手机横过来，再点击横屏开始。</p>
+          <button class="primary-button orientation-button" id="orientationButton" type="button">横屏开始</button>
+          <small id="orientationHint">如果浏览器没有自动旋转，请手动打开系统横屏。</small>
+        </div>
+      </section>
+    </div>
+
+    <script src="assets/vendor/three.min.js?v=0.149.0"></script>
+    <script src="app.js?v=20260623-touch-controls"></script>
+  </body>
+</html>
